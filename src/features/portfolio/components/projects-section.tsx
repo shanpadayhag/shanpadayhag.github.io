@@ -26,7 +26,7 @@ export default function ProjectsSection() {
             <ProjectCard project={featuredProject} isFeatured />
           </div>
         )}
-        <div className="mt-5 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-5 grid gap-5 md:grid-cols-2">
           {otherProjects.map((project) => (
             <ProjectCard
               key={project.name}

@@ -34,7 +34,6 @@ export const portfolioContent = {
     {
       name: "DaiBX",
       category: "Planning, start to finish",
-      illustration: "planner",
       screenshot: {
         slug: "daibx",
         alt: "DaiBX board named Personal: a To do list with Plan weekend hike, Renew library card and Book dentist appointment, and a Doing list with Read chapter 4 and Fix bike brakes.",
@@ -56,29 +55,8 @@ export const portfolioContent = {
       noteHref: "/blog/checking-daibx-against-asvs/",
     },
     {
-      name: "Showcase Authentication Service",
-      category: "Identity & access",
-      illustration: "auth",
-      illustrationLabel:
-        "Authentication flow from credentials through verification to revocable sessions",
-      diagramLabels: [
-        "Credentials",
-        "Verify",
-        "Session",
-        "Argon2id",
-        "JWT access",
-        "Revocable refresh",
-      ],
-      stack: "Rust · Axum · AWS Lambda · PostgreSQL · sqlx · OpenAPI",
-      description:
-        "A production-shaped authentication vertical slice: Argon2id password hashing, email verification, JWT access tokens, revocable opaque refresh tokens, a contract-first API, and integration tests that run the whole sign-in flow against PostgreSQL.",
-      href: "https://github.com/shanpadayhag/showcase-auth-service",
-      noteHref: "/blog/refresh-tokens-you-can-take-back/",
-    },
-    {
       name: "Savings Tracker",
       category: "Local-first finance",
-      illustration: "ledger",
       screenshot: {
         slug: "savings-tracker",
         alt: "Savings Tracker dashboard: a net worth of $9,432.55, with $4,282.55 in wallets, $5,150.00 in goals and $267.45 spent this month, above a note that the New laptop goal is 53% complete.",
@@ -92,7 +70,6 @@ export const portfolioContent = {
     {
       name: "Study Aid",
       category: "Learning, local-first",
-      illustration: "study",
       screenshot: {
         slug: "study-aid",
         alt: "Study Aid reviewing a World capitals deck: the answer “Canberra, not Sydney.” is revealed below its question, above the Again, Hard, Good and Easy rating buttons.",

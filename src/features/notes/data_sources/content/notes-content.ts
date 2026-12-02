@@ -15,21 +15,6 @@ export const asvsCheckNote: Note = {
   readingMinutes: 4,
 };
 
-export const refreshTokenNote: Note = {
-  slug: "refresh-tokens-you-can-take-back",
-  title: "Refresh tokens you can take back",
-  documentTitle: "Refresh Tokens You Can Take Back",
-  description:
-    "How the Showcase Authentication Service keeps people signed in with opaque, hashed, revocable refresh tokens, and what its first version deliberately leaves out.",
-  summary:
-    "Why the “stay signed in” token is a random string the server only keeps a hash of, and what the first version leaves out.",
-  standfirst:
-    "A signed token is easy to check and hard to take back. The fix is to give that job to a second token the server can forget.",
-  category: "Authentication · Showcase",
-  publishedOn: "2026-11-21",
-  readingMinutes: 3,
-};
-
 export const firstMeetingNote: Note = {
   slug: "the-first-meeting",
   title: "The meeting that taught me to think like an engineer.",
@@ -53,11 +38,11 @@ export const notesContent = {
     "Short write-ups of decisions in my projects — what I chose, what I left out, and why — plus the conversation that started it all.",
   documentTitle: "Notes — Shan Padayhag",
   description:
-    "Engineering notes by Shan Padayhag: security and authentication decisions in personal projects, and the mentorship that shaped how he works.",
+    "Engineering notes by Shan Padayhag: security decisions in a personal project, and the mentorship that shaped how he works.",
   readAction: "Read the note",
   homeAction: "Home",
   notesAction: "Notes",
   backToNotesAction: "Back to all notes",
   author: "Shan Padayhag",
-  notes: [asvsCheckNote, refreshTokenNote, firstMeetingNote],
+  notes: [asvsCheckNote, firstMeetingNote],
 };

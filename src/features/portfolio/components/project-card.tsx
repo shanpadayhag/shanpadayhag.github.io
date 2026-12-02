@@ -6,7 +6,6 @@ import {
   type PortfolioProject,
 } from "@/features/portfolio/data_sources/content/portfolio-content";
 import ProjectScreenshotFigure from "@/features/portfolio/components/project-screenshot-figure";
-import ProjectVisual from "@/features/portfolio/components/project-visual";
 
 type ProjectCardProps = {
   project: PortfolioProject;
@@ -20,21 +19,17 @@ export default function ProjectCard({ project, isFeatured }: ProjectCardProps) {
   ];
   return (
     <article
-      aria-labelledby={`project-${project.illustration}`}
+      aria-labelledby={`project-${project.screenshot.slug}`}
       className={cn(
         "bg-card border-border flex flex-col overflow-hidden rounded-[2rem] border shadow-[0_18px_50px_-32px_rgb(14_21_18/0.4)]",
         isFeatured && "lg:grid lg:grid-cols-2",
       )}
     >
       <div className={cn("bg-accent/70 min-h-64", isFeatured && "lg:min-h-96")}>
-        {project.screenshot ? (
-          <ProjectScreenshotFigure
-            screenshot={project.screenshot}
-            isFeatured={isFeatured}
-          />
-        ) : (
-          <ProjectVisual project={project} />
-        )}
+        <ProjectScreenshotFigure
+          screenshot={project.screenshot}
+          isFeatured={isFeatured}
+        />
       </div>
       <div
         className={cn(
@@ -44,7 +39,7 @@ export default function ProjectCard({ project, isFeatured }: ProjectCardProps) {
       >
         <div>
           <h3
-            id={`project-${project.illustration}`}
+            id={`project-${project.screenshot.slug}`}
             className={cn(
               "text-2xl font-semibold tracking-[-0.02em]",
               isFeatured && "lg:text-4xl",

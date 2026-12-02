@@ -34,7 +34,7 @@ describe("notes content", () => {
     const projectNoteHrefs = portfolioContent.projects.flatMap((project) =>
       project.noteHref ? [project.noteHref] : [],
     );
-    expect(projectNoteHrefs).toHaveLength(2);
+    expect(projectNoteHrefs).toEqual(["/blog/checking-daibx-against-asvs/"]);
     for (const projectNoteHref of projectNoteHrefs) {
       expect(publishedNoteHrefs.has(projectNoteHref)).toBe(true);
     }

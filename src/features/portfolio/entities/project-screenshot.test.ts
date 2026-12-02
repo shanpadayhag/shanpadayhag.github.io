@@ -32,20 +32,12 @@ function readWebpDimensions(fileBytes: Buffer) {
   throw new Error(`Not a WebP image (chunk ${chunkType})`);
 }
 
-const screenshotProjects = portfolioContent.projects.flatMap((project) =>
-  project.screenshot ? [{ name: project.name, ...project.screenshot }] : [],
-);
+const screenshotProjects = portfolioContent.projects.map((project) => ({
+  name: project.name,
+  ...project.screenshot,
+}));
 
 describe("the project screenshots", () => {
-  it("leave the Showcase Authentication Service on its drawing", () => {
-    const projectsWithoutScreenshot = portfolioContent.projects
-      .filter((project) => !project.screenshot)
-      .map((project) => project.name);
-    expect(projectsWithoutScreenshot).toContain(
-      "Showcase Authentication Service",
-    );
-  });
-
   describe.each(screenshotProjects)("$name", (screenshot) => {
     it.each(projectScreenshotWidths)(
       "has a %i px WebP of the right size within budget",
